@@ -217,3 +217,43 @@ Now if you look at your song folder, you should see a new folder called **assets
   ├── syn9.ogg
   └── synpad.ogg
 
+Creating Index File
+===================
+
+Now, the client needs to know what songs are available in the server.
+You need to create an index file. You can do it by running this command in the server folder::
+
+  PS> bemuse-tools index
+
+  Absurd Gaff - siromaru       160bpm [schranz] siromaru / BMSSP-Absurd Gaff 3 6 8 10 10 21 [no-meta]
+  ametsuchi - stereoberry      122bpm [discopunk / shoegazer] stereoberry / BMSSP-ametsuchi 1 3 5 5 8 [no-meta]
+  atonement you you - unknown  197bpm [NO GENRE] Unknown Artist / BMSSP-atonement you you 4 6 [no-meta]
+  AVALON - Team.SASAKURATION   200bpm [Ω] Team:SASAKURATION-AVALON 0 5 6 10 10 12 12 [no-me ta]
+  ...
+
+After running, you will see these ``index.json`` and ``index.cache`` appear in your folder::
+
+  myserver
+  ├── AVALON - Team.SASAKURATION
+  ├── Absurd Gaff - siromaru
+  ├── Declinin' - ____(sta)
+  ├── HE is an Energizer - Mr.ABC
+  ├── I'll_forget_you_you'll_never_forget_me - mommy
+  ├── Lapis - SHIKI
+  │   ...
+  ├── index.cache
+  └── index.json
+
+Upload
+======
+
+Upload ``index.json``, all ``*.bemuse`` and ``*.bms/bme/bml`` files to a web server.
+Make sure the directory layout is the same.
+`Enable cross-origin resource sharing <http://enable-cors.org/>`_ on your web server to allow Bemuse client to connect.
+
+Try It
+======
+
+Go to ``http://bemuse.ninja/?BEMUSE_MUSIC_SERVER=<your URL>``
+
+Example: http://bemuse.ninja/?BEMUSE_MUSIC_SERVER=http://flicknote.bemuse.ninja/bemuse/mumei12
