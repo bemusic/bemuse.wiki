@@ -10,7 +10,7 @@ You need to install:
 - **Windows only:** `QuickTime Player <http://www.apple.com/quicktime/download/>`_ or `iTunes <http://www.apple.com/itunes/download/>`_
 - **Windows only:** `qaac`_
 
-.. _Node.js:: https://nodejs.org/
-.. _SoX:: http://sox.sourceforge.net/
-.. _Homebrew:: http://brew.sh/
-.. _qaac:: https://sites.google.com/site/qaacpage/
+.. _Node.js: https://nodejs.org/
+.. _SoX: http://sox.sourceforge.net/
+.. _Homebrew: http://brew.sh/
+.. _qaac: https://sites.google.com/site/qaacpage/
