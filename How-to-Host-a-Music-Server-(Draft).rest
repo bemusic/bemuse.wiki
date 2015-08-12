@@ -101,14 +101,3 @@ Open **Powershell** (or Command Prompt) and add the PATH variable::
 .. _Homebrew: http://brew.sh/
 .. _qaac: https://sites.google.com/site/qaacpage/
 
-
-Install Bemuse Tools
-====================
-
-Bemuse Tools is a command line application to help you generate files for Bemuse music server.
-Install it using **npm** command, which comes with Node.js::
-
-  npm install -g bemuse-tools
-
-Installation Check
-~~~~~~~~~~~~~~~~~~
