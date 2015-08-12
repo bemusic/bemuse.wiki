@@ -1,0 +1,8 @@
+You need to install:
+
+* Windows
+
+  - `Node.js`_
+  - `SoX`_
+
+.. Node.js:: https://nodejs.org/
