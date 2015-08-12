@@ -111,7 +111,7 @@ Install it using **npm** command, which comes with Node.js::
   npm install -g bemuse-tools
 
 Installation Check
-~~~~~~~~~~~~~~~~~~
+------------------
 
 Run the following command::
 
