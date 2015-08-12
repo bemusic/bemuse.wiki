@@ -101,3 +101,28 @@ Open **Powershell** (or Command Prompt) and add the PATH variable::
 .. _Homebrew: http://brew.sh/
 .. _qaac: https://sites.google.com/site/qaacpage/
 
+
+Install Bemuse Tools
+====================
+
+Bemuse Tools is a command line application to help you generate files for Bemuse music server.
+Install it using **npm** command, which comes with Node.js::
+
+  npm install -g bemuse-tools
+
+Installation Check
+~~~~~~~~~~~~~~~~~~
+
+Run the following command::
+
+  bemuse-tools
+
+It should display the version::
+
+  This is bemuse-tools v1.1.0-beta.1
+
+    bemuse-tools: Tools for Bemuse
+
+    index [-r] — Index BMS files in current directory
+    pack <path> — Packs sounds and BGAs into assets folder
+    server <path> — Serves a Bemuse server (no indexing or conversion)
