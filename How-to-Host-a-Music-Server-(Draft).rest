@@ -11,20 +11,16 @@ Mac OS X
 Prerequisite Check
 ~~~~~~~~~~~~~~~~~~
 
-**Node.js**: Inside Terminal::
+Run these commands inside the Terminal.
+
+**Node.js**: You should see the version number::
 
   $ node -v
-
-It should display Node.js version number::
-
   v0.12.7
 
-**SoX**: Inside Terminal::
+**SoX**: You should see the SoX version::
 
   $ sox --version
-
-It should display SoX version::
-
   sox:      SoX v14.4.1
 
 On some computer it will not display the version number::
@@ -77,22 +73,24 @@ Open **Powershell** (or Command Prompt) and add the PATH variable::
 
   PS> $env:Path += ";C:\Bemuse\vendor\bin"
 
-Check Node.js::
+**Node.js**: You should see the version number::
 
   PS> node -v
   v0.12.0
 
-Check SoX::
+**SoX**: You should see the version number::
 
   PS> sox --version
   C:\Bemuse\vendor\bin\sox.exe:      SoX v14.4.2
 
-Check qaac::
+**qaac**: You should see the help text::
 
-  PS C:\Users\Thai> qaac -h
+  PS C:\Users\Thai> qaac
   qaac 2.47
   Usage: qaac [options] infiles....
 
+  ...
+  ...
   ...
 
 .. _Node.js: https://nodejs.org/
