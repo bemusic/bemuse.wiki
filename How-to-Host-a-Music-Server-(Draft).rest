@@ -1,14 +1,20 @@
-You need to install:
+Prerequisites
+=============
 
-- **Mac only:** Homebrew
+Mac OS X
+--------
+
+- `Homebrew`_
 - `Node.js`_
-- `SoX`_
+- `SoX`_: ``brew install sox``
 
-  - **Windows:** Download the Windows version from http://sourceforge.net/projects/sox/files/sox/
-  - **Mac:** ``brew install sox``
+Windows
+-------
 
-- **Windows only:** `QuickTime Player <http://www.apple.com/quicktime/download/>`_ or `iTunes <http://www.apple.com/itunes/download/>`_
-- **Windows only:** `qaac`_
+- `Node.js`_
+- `SoX`_: Download from http://sourceforge.net/projects/sox/files/sox/
+- `QuickTime Player <http://www.apple.com/quicktime/download/>`_ or `iTunes <http://www.apple.com/itunes/download/>`_
+- `qaac`_
 
 .. _Node.js: https://nodejs.org/
 .. _SoX: http://sox.sourceforge.net/
