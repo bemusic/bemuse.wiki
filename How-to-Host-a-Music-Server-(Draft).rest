@@ -8,8 +8,8 @@ Mac OS X
 - `Node.js`_
 - `SoX`_: ``brew install sox``
 
-Check
-~~~~~
+Prerequisite Check
+~~~~~~~~~~~~~~~~~~
 
 **Node.js**: Inside Terminal::
 
@@ -39,8 +39,61 @@ Windows
 - `QuickTime Player <http://www.apple.com/quicktime/download/>`_ or `iTunes <http://www.apple.com/itunes/download/>`_
 - `qaac`_
 
-Check
-~~~~~
+Installation
+~~~~~~~~~~~~
+
+Create a directory to store the program files. For example: ``C:\Bemuse\vendor\bin``. Extract files into that folder. Your tree should look like this::
+
+  C:
+  └── Bemuse
+      └── vendor
+          └── bin
+              ├── libflac-8.dll
+              ├── libgcc_s_sjlj-1.dll
+              ├── libgomp-1.dll
+              ├── libid3tag-0.dll
+              ├── libogg-0.dll
+              ├── libpng16-16.dll
+              ├── libsox-3.dll
+              ├── libsoxconvolver64.dll
+              ├── libsoxr64.dll
+              ├── libssp-0.dll
+              ├── libvorbis-0.dll
+              ├── libvorbisenc-2.dll
+              ├── libvorbisfile-3.dll
+              ├── libwavpack-1.dll
+              ├── libwinpthread-1.dll
+              ├── qaac.exe
+              ├── refalac.exe
+              ├── sox.exe
+              ├── wget.exe
+              ├── wget.ini
+              └── zlib1.dll
+
+Prerequisite Check
+~~~~~~~~~~~~~~~~~~
+
+Open **Powershell** (or Command Prompt) and add the PATH variable::
+
+  PS> $env:Path += ";C:\Bemuse\vendor\bin"
+
+Check Node.js::
+
+  PS> node -v
+  v0.12.0
+
+Check SoX::
+
+  PS> sox --version
+  C:\Bemuse\vendor\bin\sox.exe:      SoX v14.4.2
+
+Check qaac::
+
+  PS C:\Users\Thai> qaac -h
+  qaac 2.47
+  Usage: qaac [options] infiles....
+
+  ...
 
 .. _Node.js: https://nodejs.org/
 .. _SoX: http://sox.sourceforge.net/
