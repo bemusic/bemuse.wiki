@@ -87,7 +87,7 @@ Open **Powershell** (or Command Prompt) and add the PATH variable::
 
 **qaac**: You should see the help text::
 
-  PS C:\Users\Thai> qaac
+  PS> qaac
   qaac 2.47
   Usage: qaac [options] infiles....
 
@@ -108,14 +108,14 @@ Install Bemuse Tools
 Bemuse Tools is a command line application to help you generate files for Bemuse music server.
 Install it using **npm** command, which comes with Node.js::
 
-  npm install -g bemuse-tools
+  PS> npm install -g bemuse-tools
 
 Installation Check
 ------------------
 
 Run the following command::
 
-  bemuse-tools
+  PS> bemuse-tools
 
 It should display the version::
 
@@ -126,3 +126,94 @@ It should display the version::
     index [-r] — Index BMS files in current directory
     pack <path> — Packs sounds and BGAs into assets folder
     server <path> — Serves a Bemuse server (no indexing or conversion)
+
+Creating Your Server Folder
+===========================
+
+Extract your BMS files into a folder. One song per folder. For example::
+
+  C:
+  └── Bemuse
+      └── myserver
+          ├── song1
+          │   ├── song1_N.bms
+          │   ├── song1_H.bms
+          │   ├── song1_A.bms
+          │   ├── bass.wav
+          │   └── kick.wav
+          └── song2
+              ├── song2_N.bms
+              ├── song2_H.bms
+              ├── song2_A.bms
+              ├── go.wav
+              ├── back.wav
+              ├── to.wav
+              ├── your.wav
+              └── rave.wav
+
+
+Creating Bemuse Packages
+========================
+
+Normally, a BMS package comes in ``.rar`` or ``.zip`` format.
+Inside that package, there are few BMS files and hundreds of sound files.
+
+It's not practical to extract ``.rar`` or ``.zip`` files in the browser.
+It's also not practical to download hundreds of small files (very slow).
+
+In Bemuse, keysounds are packed into ``.bemuse`` format.
+They are split into many parts.
+Each part is about 1.4mb.
+
+Inside Terminal or Powershell, ``cd`` to the server folder::
+
+  PS> cd C:\Bemuse\myserver
+
+Then invoke ``bemuse-tools pack`` with the folder you want to pack::
+
+  PS> bemuse-tools pack 'Lapis - SHIKI'
+  -> Loading audios
+  -> Loading movies
+  -> Loading and converting images
+
+  -> Converting audio to ogg [better audio performance]
+  .....................................................................................................
+  ..................................................
+  -> Converting audio to m4a [for iOS and Safari]
+  .....................................................................................................
+  ..................................................
+  -> Writing...
+  Written m4a.1.550eda0a.bemuse
+  Written m4a.2.50a08444.bemuse
+  Written m4a.3.6b0990a9.bemuse
+  ...
+  Written metadata.json
+
+Now if you look at your song folder, you should see a new folder called **assets**::
+
+  Lapis - SHIKI
+  ├── assets
+  │   ├── bga.1.e0a51d24.bemuse
+  │   ├── bga.2.d582293b.bemuse
+  │   ├── bga.3.28d51957.bemuse
+  │   │   ...
+  │   ├── m4a.1.550eda0a.bemuse
+  │   ├── m4a.2.50a08444.bemuse
+  │   ├── m4a.3.6b0990a9.bemuse
+  │   │   ...
+  │   ├── metadata.json
+  │   ├── ogg.1.d9bfef56.bemuse
+  │   ├── ogg.2.2105f7cc.bemuse
+  │   └── ogg.3.766f65d4.bemuse
+  │       ...
+  ├── ba11.ogg
+  ├── ba12.ogg
+  ├── ba13.ogg
+  │   ...
+  ├── lapis5key.bms
+  ├── lapis7keya.bme
+  ├── lapis7keyl.bme
+  │   ...
+  ├── syn9.ogg
+  └── synpad.ogg
+
