@@ -112,17 +112,3 @@ Install it using **npm** command, which comes with Node.js::
 
 Installation Check
 ~~~~~~~~~~~~~~~~~~
-
-Run the following command::
-
-  bemuse-tools
-
-It should display the version::
-
-  This is bemuse-tools v1.1.0-beta.1
-
-    bemuse-tools: Tools for Bemuse
-
-    index [-r] — Index BMS files in current directory
-    pack <path> — Packs sounds and BGAs into assets folder
-    server <path> — Serves a Bemuse server (no indexing or conversion)
