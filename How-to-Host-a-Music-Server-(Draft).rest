@@ -8,6 +8,29 @@ Mac OS X
 - `Node.js`_
 - `SoX`_: ``brew install sox``
 
+Check
+~~~~~
+
+**Node.js**: Inside Terminal::
+
+  $ node -v
+
+It should display Node.js version number::
+
+  v0.12.7
+
+**SoX**: Inside Terminal::
+
+  $ sox --version
+
+It should display SoX version::
+
+  sox:      SoX v14.4.1
+
+On some computer it will not display the version number::
+
+  sox:      SoX v
+
 Windows
 -------
 
@@ -15,6 +38,9 @@ Windows
 - `SoX`_: Download from http://sourceforge.net/projects/sox/files/sox/
 - `QuickTime Player <http://www.apple.com/quicktime/download/>`_ or `iTunes <http://www.apple.com/itunes/download/>`_
 - `qaac`_
+
+Check
+~~~~~
 
 .. _Node.js: https://nodejs.org/
 .. _SoX: http://sox.sourceforge.net/
