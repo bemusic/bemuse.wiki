@@ -8,7 +8,7 @@ Mac OS X
 
 - `Homebrew`_
 - `Node.js`_
-- `SoX`_: ``brew install sox``
+- `SoX`_: ``brew install sox --with-libvorbis``
 
 Prerequisite Check
 ~~~~~~~~~~~~~~~~~~
